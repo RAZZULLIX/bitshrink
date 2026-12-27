@@ -53,4 +53,5 @@ python bitshrink.py -c example.txt example.shrinked
 
 ## License  
 
-BitShrink is distributed under the GPL v3 license. Refer to the LICENSE file for details.  
+Copyright (c) 2026 LABORATORI RAZZULLIX SRL <https://laboratorirazzullix.it>.  
+BitShrink is distributed under the GNU General Public License v3.0 or later. Refer to the LICENSE file for details.  
